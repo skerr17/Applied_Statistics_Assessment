@@ -1,7 +1,7 @@
 # Applied Statistics Assessment
 
-**Author:** Stephen Kerr  
-**Module:** Applied Statistics (Winter 26/27), HDip in Computing and Data Analytics, ATU  
+### Authored by Stephen Kerr
+**Module:** Applied Statistics, HDip in Computing and Data Analytics, ATU  
 **Lecturer:** Ian McLoughlin
 
 ## Purpose
