@@ -1,62 +1,96 @@
-# Assessment Submission for Applied Statistics
+# Applied Statistics Assessment
 
-By Stephen Kerr
+**Author:** Stephen Kerr  
+**Module:** Applied Statistics (Winter 26/27), HDip in Computing and Data Analytics, ATU  
+**Lecturer:** Ian McLoughlin
 
-## Purpose of this Repository 
-This repository contains my submission for the assessment for the Applied Statistics module as part of my HDIP in Computing and Data Analytics. 
+## Purpose
 
-The purpose of this assessment is to demonstrate my achievement of the module learning outcomes.  
+This repository contains my assessment for the Applied Statistics module.
+It is a statistical analysis of the classic Iris dataset (Fisher, 1936), covering
+distributions, correlation, t-tests and one-way ANOVA.
 
-The aim of the **Applied Statistics** module is to enable students to demonstrate their ability to:
->1. XXXXXXXXXXXXXXXXXXXXXXXXXXX
+The full analysis is in the Jupyter notebook [`problems.ipynb`](problems.ipynb).
 
+## Contents of the Notebook
 
-See the documentation [here](https://github.com/ianmcloughlin/computer-infrastructure/blob/main/README.md).   -> Update Link
-The Lecturer for this Module is Ian McLoughlin (email: ian.mcloughlin@atu.ie)
+| Problem | Topic |
+|---|---|
+| 1 | Exploring the distribution of petal length and fitting normal distributions |
+| 2 | Pearson correlation between petal length and petal width, overall and by species |
+| 3 | Independent-samples t-tests comparing the three species |
+| 4 | One-way ANOVA and the multiple-comparisons problem |
 
-## Technologies 
-- Python
-- Git, GitHub & GitHub Actions
+## Repository Structure
 
-## Table of Contents
-- `problem.ipynb` -> A jupeter notebook that contains the following **Assessment Problems**: 
-    - Problem 1: XXXXX
-    - Problem 2: XXXXX
-    - Problem 3: XXXXX
-    - Problem 4: XXXXX
-
-- `data` -> XXXXX
-
-
-## How to Run -> Update
-1. Clone the repository 
-```bash
-git clone https://github.com/skerr17/computer-infrastructure-assessment.git
-cd computer-infrastructure-assessment
+```text
+.
+├── data/
+│   └── iris.csv          # Iris dataset (see Data Source below)
+├── img/
+│   └── iris_species.png  # Image used in the notebook introduction
+├── AGENTS.md             # Guidance for AI coding assistants
+├── problems.ipynb        # Main assessment notebook
+├── requirements.txt      # Python packages required to run the notebook
+└── README.md
 ```
 
-2. Install the required Python packages
-```bash
-pip install -r requirements.txt
-```
+## How to Run
 
-3. Run the script
-```bash
-./faang.py
-```
+Requires Python 3.10 or later.
 
-4. Run the Python Notebook
-```bash
-jupyter notebook problem.ipynb
-```
+1. Clone the repository:
 
+   ```bash
+   git clone https://github.com/skerr17/Applied_Statistics_Assessment.git
+   cd Applied_Statistics_Assessment
+   ```
 
-## Assessment Links -> Update
-- The  Problems Descriptions are outlined in the following link: [Assessment Description](https://github.com/ianmcloughlin/computer-infrastructure/blob/main/assessment/problems.md)
-- The Marking Scheme is outlined in the following link: [Assessment Marking Scheme](https://github.com/ianmcloughlin/computer-infrastructure/blob/main/assessment/assessment.md)
+2. (Optional) Create and activate a virtual environment:
 
+   ```bash
+   python -m venv .venv
+   # Windows
+   .venv\Scripts\activate
+   # macOS / Linux
+   source .venv/bin/activate
+   ```
 
-To learn more information on the HDIP review the link here: [HDIP in Computing and Data Analytics](https://www.atu.ie/courses/higher-diploma-in-science-data-analytics)
+3. Install the required packages:
 
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-# End
+4. Open the notebook:
+
+   ```bash
+   jupyter notebook problems.ipynb
+   ```
+
+The notebook runs top to bottom in well under three minutes and needs no internet
+connection, because the dataset is stored locally in `data/`.
+
+## Data Source
+
+`data/iris.csv` is the version of the Iris dataset distributed with the
+[seaborn-data repository](https://github.com/mwaskom/seaborn-data), as specified in
+the assessment brief. It contains 150 flowers (50 of each of *setosa*, *versicolor*
+and *virginica*) with four measurements in centimetres.
+
+Original source: Fisher, R. A. (1936). *The use of multiple measurements in taxonomic
+problems.* Annals of Eugenics, 7(2), 179–188. Also available from the
+[UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/53/iris).
+
+## Use of AI
+
+AI tools were used as a learning and programming aid in line with the guidance in
+[`AGENTS.md`](AGENTS.md).
+
+## Assessment Brief
+
+The assessment brief and marking scheme are in the module repository:
+[link to module repo]
+
+---
+**End**
