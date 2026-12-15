@@ -1,6 +1,6 @@
 # Applied Statistics Assessment
 
-### Authored by Stephen Kerr
+**Author:** Stephen Kerr
 **Module:** Applied Statistics, HDip in Computing and Data Analytics, ATU  
 **Lecturer:** Ian McLoughlin
 
@@ -90,7 +90,7 @@ AI tools were used as a learning and programming aid in line with the guidance i
 ## Assessment Brief
 
 The assessment brief and marking scheme are in the module repository:
-[link to module repo]
+[link to module repo](https://github.com/ianmcloughlin/applied-statistics/blob/main/assessment.md)
 
 ---
 **End**
